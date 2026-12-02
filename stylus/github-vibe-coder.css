@@ -1,0 +1,95 @@
+/* GitHub Vibe Coder Dashboard — Stylus
+   Apply to: https://github.com/*
+   This is a cosmetic browser theme. It does not change GitHub for other visitors.
+*/
+
+@-moz-document domain("github.com") {
+  :root {
+    color-scheme: dark;
+    --vc-bg: #080d18;
+    --vc-surface: #0d1424;
+    --vc-surface-2: #111c30;
+    --vc-border: rgba(88, 166, 255, .20);
+    --vc-blue: #58a6ff;
+    --vc-purple: #a371f7;
+    --vc-cyan: #39d0d8;
+  }
+
+  body,
+  .logged-in.env-production {
+    background: var(--vc-bg) !important;
+  }
+
+  .AppHeader,
+  .Header,
+  .Header-old,
+  .UnderlineNav,
+  .PageHeader,
+  .Subhead {
+    background-color: var(--vc-surface) !important;
+    border-color: var(--vc-border) !important;
+  }
+
+  .Box,
+  .BorderGrid,
+  .repository-content .Box,
+  .file-wrap,
+  .commit-tease,
+  .discussion-timeline-actions {
+    border-color: var(--vc-border) !important;
+    border-radius: 12px !important;
+  }
+
+  .Box,
+  .blankslate,
+  .flash,
+  .Popover-message {
+    background-color: var(--vc-surface) !important;
+  }
+
+  .btn,
+  .Button,
+  .form-control,
+  input,
+  textarea,
+  select {
+    border-radius: 8px !important;
+  }
+
+  a,
+  .Link,
+  .link-gray {
+    text-decoration-color: rgba(88, 166, 255, .35);
+  }
+
+  a:hover,
+  .Link:hover {
+    color: var(--vc-cyan) !important;
+  }
+
+  .color-bg-default,
+  .color-bg-overlay,
+  .color-canvas-default {
+    background-color: var(--vc-bg) !important;
+  }
+
+  .color-border-default,
+  .color-border-muted {
+    border-color: var(--vc-border) !important;
+  }
+
+  /* Keep code areas readable and slightly distinct. */
+  pre,
+  code,
+  .blob-code,
+  .react-code-text {
+    background-color: #080f1d !important;
+  }
+
+  /* Subtle accent for primary actions. */
+  .btn-primary,
+  .Button--primary {
+    background: linear-gradient(110deg, #1677d2, #7046c8) !important;
+    border-color: transparent !important;
+  }
+}
